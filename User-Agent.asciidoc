@@ -1,39 +1,39 @@
 .Android
 [source,python]
 ----
-Mozilla/5.0 (Android 4.4; Mobile; rv:41.0) Gecko/41.0 Firefox/41.0
-Mozilla/5.0 (Android 4.4; Tablet; rv:41.0) Gecko/41.0 Firefox/41.0
+Mozilla/5.0 (Android 7.1.1; Tablet; rv:51.0) Gecko/51.0 Firefox/51.0
+Mozilla/5.0 (Android 6.0; Tablet; rv:49.0) Gecko/49.0 Firefox/49.0
 ----
-.Linux 32-bit and 64-bit 
+.Linux 64-bit and 32-bit
 [source,python]
 ----
-Mozilla/5.0 (X11; Linux i686; rv:10.0) Gecko/20100101 Firefox/33.0
-Mozilla/5.0 (X11; Linux x86_64; rv:10.0) Gecko/20100101 Firefox/33.0
+Mozilla/5.0 (X11; Linux x86_64; rv:51.0) Gecko/20100101 Firefox/51.0
+Mozilla/5.0 (X11; Linux i686; rv:51.0) Gecko/20100101 Firefox/51.0
 ----
-.Mac Intel and PPC
+.Mac Intel
 [source,python]
 ----
-Mozilla/5.0 (Macintosh; Intel Mac OS X ; rv:10.0) Gecko/20100101 Firefox/33.0
-Mozilla/5.0 (Macintosh; PPC Mac OS X 10.6; rv:10.0) Gecko/20100101 Firefox/33.0
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10.10; rv:51.0) Gecko/20100101 Firefox/51.0
 ----
 .MS Windows 10 and 8.1 and 7
 [source,python]
 ----
-Mozilla/5.0 (Windows NT 10.0; WOW64; rv:45.0) Gecko/20100101 Firefox/45.0
-Mozilla/5.0 (Windows NT 6.3; WOW64; rv:45.0) Gecko/20100101 Firefox/45.0
-Mozilla/5.0 (Windows NT 6.1; WOW64; rv:45.0) Gecko/20100101 Firefox/45.0
+Mozilla/5.0 (Windows NT 10.0; WOW64; rv:51.0) Gecko/20100101 Firefox/51.0
+Mozilla/5.0 (Windows NT 6.3; WOW64; rv:51.0) Gecko/20100101 Firefox/51.0
+Mozilla/5.0 (Windows NT 6.1; WOW64; rv:51.0) Gecko/20100101 Firefox/51.0
 ----
 .IE 11 on Win 8.1
 [source,python]
 ----
 Mozilla/5.0 (Windows NT 6.3; WOW64; Trident/7.0; Touch; rv:11.0) like Gecko
 ----
-.SeaMonkey Windows and Mac and Linux
+.SeaMonkey Windows XP and Linux and Mac and OpenBSD
 [source,python]
 ----
-Mozilla/5.0 (Windows NT 5.2; rv:10.0.1) Gecko/20100101 Firefox/10.0.1 SeaMonkey/2.7.1
-Mozilla/5.0 (Macintosh; Intel Mac OS X 10.5; rv:10.0.1) Gecko/20100101 Firefox/10.0.1 SeaMonkey/2.7.1
-Mozilla/5.0 (X11; Linux i686; rv:10.0.1) Gecko/20100101 Firefox/10.0.1 SeaMonkey/2.7.1
+Mozilla/5.0 (Windows NT 5.1; rv:49.0) Gecko/20100101 SeaMonkey/2.46
+Mozilla/5.0 (X11; Linux i686; rv:10.0.1) Gecko/20100101 Firefox/49.0 SeaMonkey/2.46
+Mozilla/5.0 (Macintosh; Intel Mac OS X 10.12; rv:49.0) Gecko/20100101 Firefox/49.0 SeaMonkey/2.46
+Mozilla/5.0 (X11; OpenBSD amd64; rv:49.0) Gecko/20100101 Firefox/49.0 SeaMonkey/2.46
 ----
 .Firefox OS
 [source,python]
