@@ -10,12 +10,11 @@ Mozilla/5.0 (Android 4.4; Tablet; rv:41.0) Gecko/41.0 Firefox/41.0
 Mozilla/5.0 (X11; Linux i686; rv:10.0) Gecko/20100101 Firefox/33.0
 Mozilla/5.0 (X11; Linux x86_64; rv:10.0) Gecko/20100101 Firefox/33.0
 ----
-.Mac Intel and PPC and Safari
+.Mac Intel and PPC
 [source,python]
 ----
 Mozilla/5.0 (Macintosh; Intel Mac OS X ; rv:10.0) Gecko/20100101 Firefox/33.0
 Mozilla/5.0 (Macintosh; PPC Mac OS X 10.6; rv:10.0) Gecko/20100101 Firefox/33.0
-Mozilla/5.0 (Macintosh; Intel Mac OS X 10_9_4) AppleWebKit/537.78.2 (KHTML, like Gecko) Version/7.0.6 Safari/537.78.2
 ----
 .MS Windows 10 and 8.1 and 7
 [source,python]
@@ -40,11 +39,6 @@ Mozilla/5.0 (X11; Linux i686; rv:10.0.1) Gecko/20100101 Firefox/10.0.1 SeaMonkey
 [source,python]
 ----
 Mozilla/5.0 (TV; rv:44.0) Gecko/44.0 Firefox/44.0
-----
-.Firefox for iOS
-[source,python]
-----
-Mozilla/5.0 (iPad; CPU iPhone OS 8_3 like Mac OS X) AppleWebKit/600.1.4 (KHTML, like Gecko) FxiOS/1.0 Mobile/12F69 Safari/600.1.4
 ----
 .Test
 [source,python]
