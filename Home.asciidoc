@@ -1,0 +1,30 @@
+=Legacy-user.js is a fork of ghacksuserjs/ghacks-user.js
+
+==A User.js file is used to modify preference settings in gecko-based applications.
+
+About:config entries allow manual editing of many Prefs.js file strings.
+
+For instant configuration editing, a modified User.js is moved in the Profile folder.
+
+Profile folder locations:
+
+OS 	Path
+Windows 7 	>>> %APPDATA%\Mozilla\Firefox\Profiles\XXXXXXXX.your_profile_name\user.js
+Linux 	>>>~/.mozilla/firefox/XXXXXXXX.your_profile_name/user.js
+OS X 	>>>~/Library/Application Support/Firefox/Profiles/XXXXXXXX.your_profile_name
+Android 	/data/data/org.mozilla.firefox/files/mozilla/XXXXXXXX.your_profile_name and see issue #14
+Sailfish OS + Alien Dalvik 	/opt/alien/data/data/org.mozilla.firefox/files/mozilla/XXXXXXXX.your_profile_name
+Windows (portable) 	[firefox directory]\Data\profile\
+
+For resetting preferences you can delete prefs.js
+
+Installation
+Install for a single profile
+
+http://www.ghacks.net/2017/02/12/ghacks-net-firefox-user-js-config-0-11-is-out/
+http://kb.mozillazine.org/User.js_file
+
+Credits go to https://github.com/Roman-Nopantski 
+              https://github.com/pyllyukko
+MIT License
+
