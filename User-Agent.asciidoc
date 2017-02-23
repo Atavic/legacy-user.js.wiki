@@ -19,9 +19,9 @@ Mozilla/5.0 (Macintosh; PPC Mac OS X 10.6; rv:10.0) Gecko/20100101 Firefox/33.0
 .MS Windows 10 and 8.1 and 7
 [source,python]
 ----
-Mozilla/5.0 (Windows NT 10; rv:10.0) Gecko/20100101 Firefox/33.0
-Mozilla/5.0 (Windows NT 6.3; rv:10.0) Gecko/20100101 Firefox/33.0
-Mozilla/5.0 (Windows NT 6.1;  rv:10.0) Gecko/20100101 Firefox/33.0
+Mozilla/5.0 (Windows NT 10.0; WOW64; rv:45.0) Gecko/20100101 Firefox/45.0
+Mozilla/5.0 (Windows NT 6.3; WOW64; rv:45.0) Gecko/20100101 Firefox/45.0
+Mozilla/5.0 (Windows NT 6.1; WOW64; rv:45.0) Gecko/20100101 Firefox/45.0
 ----
 .IE 11 on Win 8.1
 [source,python]
