@@ -1,36 +1,12 @@
-You can customize Mozilla-based products as Firefox or Palemoon using the UI Menu: select _Edit -> Preferences_
-
-More options are available by typing `about:config`. All the changes you make are in bold fonts in the config screen. By double-clicking on a preference entry you reset it to the default value.
-
-With **Legacy-user.js** file you apply modifications by putting the custom `user.js` file in the profile folder. Place the modified `user.js` file in one of the following folders (note that `<profile folder>` and `<username>` change in your setup):
-
-***
-
-**_Android_**: /data/data/org.mozilla.firefox/files/mozilla/<profile folder>
-
-For Android also see: https://github.com/pyllyukko/user.js/issues/14
-
-__Unix-like__ (Linux):  ~/.mozilla/firefox/<profile folder>
-
-The .mozilla folder is hidden by default.
-
-**_Mac_** (may be in one of the following locations):
-
-    ~/Library/Application Support/Firefox/Profiles/<profile folder>
-    ~/Library/Mozilla/Firefox/Profiles/<profile folder> 
-
-The tilde (~) refers to logged user's Home folder.
-
-**_Windows_**: C:\Users\<username>\AppData\Roaming\Mozilla\Firefox\Profiles\yourprofile\
-
-_Windows_(portable): [firefox directory]\Data\profile\
-
-***
-
-Legacy-user.js is then read when the browser starts. Any preference in the file will be recorded in the prefs.js file. Note that removing a setting from user.js will NOT remove it from prefs.js. You need to change the setting in the UI, the about:config editor or edit the prefs.js file.
-
-Other options:
-
-`userChrome.css`
-
-`userContent.css`
+* Legacy-user.js is a fork of https://github.com/ghacksuserjs/ghacks-user.js
+* A User.js file is used to modify various preference settings in gecko-based applications.
+* About:config entries instead allow the manual editing of single Prefs.js file strings.
+* For instant multi-editing, a modified User.js is moved in the Profile folder. *You may need a backup* first.
+* Profile folder location is retrieved directly from the Firefox Help menu.
+* For resetting preferences you can delete prefs.js and a default file will be automagically created.
+* Again, you may need a backup, as any user modified string will be lost.
+* Prefs.js respawns itself, create a backup by renaming it to _prefs.js.old_ so you can revert to its previous state.
+* In this way any User.js customization can be reverted when you delete Prefs.js and modify _prefs.is.old_ attributes again. 
+* By doing this you simply have the previous preferences again. Do not forget to delete User.js if you don't like it.
+ 
+MIT License
