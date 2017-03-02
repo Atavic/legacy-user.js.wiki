@@ -9,16 +9,4 @@
 * In this way any User.js customization can be reverted when you delete Prefs.js and modify _prefs.is.old_ attributes again. 
 * By doing this you simply have the previous preferences again. Do not forget to delete User.js if you don't like it.
  
-For more info
-
-http://kb.mozillazine.org/User.js_file
-
-http://www.ghacks.net/2017/02/12/ghacks-net-firefox-user-js-config-0-11-is-out/
-
-Credits go to 
-
-https://github.com/Roman-Nopantski
-
-https://github.com/pyllyukko
-
 MIT License
