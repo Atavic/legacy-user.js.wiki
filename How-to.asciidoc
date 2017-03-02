@@ -1,5 +1,5 @@
 * Legacy-user.js is a fork of https://github.com/ghacksuserjs/ghacks-user.js
-* A User.js file is used to automagically modify various preference settings in gecko-based applications.
+* A User.js file is used to modify various preference settings in gecko-based applications.
 * About:config entries instead allow the manual editing of single Prefs.js file strings.
 * For instant multi-editing, a modified User.js is moved in the Profile folder. *You may need a backup* first.
 * Profile folder location is retrieved directly from the Firefox Help menu.
