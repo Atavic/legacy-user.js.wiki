@@ -57,6 +57,16 @@
             </tr>
             <tr>
               <td style="padding:6px">
+                Vikingvpn:
+              </td>
+              <td style="padding:6px">
+                <a href=
+                "https://vikingvpn.com/cybersecurity-wiki/browser-security/guide-hardening-mozilla-firefox-for-privacy-and-security">
+                hardening mozilla firefox for privacy and security</a>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:6px">
                 WildersSecurity:
               </td>
               <td style="padding:6px">
