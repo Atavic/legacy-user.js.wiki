@@ -7,18 +7,18 @@ You will need administrator access on the computer to save the configuration.
 With this setting enabled if a user tries to install an add-on they will see this message:
 _Software installation has been disabled by your system administrator._
 
-* Close Firefox. Create a new file ‘local-settings.js’ and put these lines:
+Close Firefox. Create a new file ‘local-settings.js’ and put these lines:
 
     pref("general.config.obscure_value", 0);
     pref("general.config.filename", "mozilla.cfg");
 
-* Create another file ‘mozilla.cfg’ and put these lines: 
+Create another file ‘mozilla.cfg’ and put these lines: 
 
     //Firefox Default Settings
     //Disable add-on installation
     lockPref("xpinstall.enabled", false); 
 
-* Save the files to the following folders:
+Save the files to the following folders:
 
     Windows 32-bit
         local-settings.js  –   C:\Program Files\Mozilla Firefox\defaults\pref
