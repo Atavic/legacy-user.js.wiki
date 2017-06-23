@@ -28,4 +28,4 @@ Save the files to the following folders:
         local-settings.js  –   C:\Program Files (x86)\Mozilla Firefox\defaults\pref
         mozilla.cfg           –  C:\Program Files (x86)\Mozilla Firefox
 
-Try installing an addon or webxtension. You should receive the aforemntioned error message.
+Try installing an addon or webxtension. You should receive the aforementioned error message.
