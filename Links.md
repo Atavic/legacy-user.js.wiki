@@ -72,7 +72,7 @@
               <td style="padding:6px">
                 <a href=
                 "https://www.wilderssecurity.com/threads/firefox-lockdown.368003/">
-                Firefox Lockdown</a>
+                Firefox Lockdown</a>, <a href="https://www.wilderssecurity.com/threads/the-paranoiacs-guide-firefox.389903/">Paranoiacs</a>
               </td>
             </tr>
           </table>
